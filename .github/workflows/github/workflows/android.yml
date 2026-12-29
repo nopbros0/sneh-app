@@ -20,7 +20,7 @@ jobs:
           channel: 'stable'
 
       - name: Generate missing Android project files
-        run: flutter create --org com.sneh --platforms=android .
+        run: flutter create --org com.sneh --project-name sneh_app --platforms=android .
 
       - run: flutter pub get
       - run: flutter build appbundle --release
